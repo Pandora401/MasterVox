@@ -1,0 +1,3 @@
+bleak>=0.22
+psutil>=5.9
+# meshtastic     # LoRa mesh boards over USB

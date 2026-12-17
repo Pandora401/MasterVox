@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded MAC vendor database (~2 MB, fetched from the Lab tab)
+mastervox/data/manuf
+mastervox/data/*.part
+
+# Scan exports may contain nearby device names / MACs - keep them local
+*.json
+!package.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
